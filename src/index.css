@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Source Sans 3", ui-sans-serif, system-ui, sans-serif;
+  --color-daun: #1f4d3a;
+  --color-daun-muda: #dfeadf;
+  --color-kunyit: #e0a526;
+  --color-sambal: #b3261e;
+  --color-kertas: #f7f8f3;
+  --color-arang: #1c1f1d;
+}
+
+body {
+  background-color: var(--color-kertas);
+  color: var(--color-arang);
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+}
